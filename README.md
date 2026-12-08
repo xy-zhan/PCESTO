@@ -1,7 +1,7 @@
 # PCESTO
 
-**Pairwise comparison model-guided optimization of 5′ UTR translation
-efficiency.**
+**Pairwise comparison-enhanced sequence translation optimizer for 5′ UTR
+translation efficiency.**
 
 PCESTO treats 5′ UTR design as a *relative* comparison problem rather than a
 regression problem. It does not search for sequences with the highest predicted
