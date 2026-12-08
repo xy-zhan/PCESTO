@@ -1,0 +1,8 @@
+# Core inference / optimization dependencies (CPU is sufficient)
+torch>=2.0
+numpy>=1.24
+
+# Additional training dependencies (needed by scripts/train_*.py)
+pandas>=1.5
+scikit-learn>=1.2
+scipy>=1.10
