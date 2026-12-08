@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Weights and outputs (large; not committed. Remove these rules to ship weights)
+*.pt
+*.npy
+*.bin
+*.pth
+checkpoints/
+output/
+*.json.tmp
+
+# Editor / OS files
+.idea/
+.vscode/
+.DS_Store
