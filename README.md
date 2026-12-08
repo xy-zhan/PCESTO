@@ -239,7 +239,7 @@ parallel reporter assays (MPRAs):
 Sequences are kept when they consist of A, C, G and T only and carry an MRL
 above zero; MRL outliers are removed per dataset with the Tukey rule (below
 Q1 − 1.5×IQR or above Q3 + 1.5×IQR). This leaves
-323,923 (HEK293T), 1,026,883 (HepG2) and 39,109 (T cell) sequences.
+323,923 (HEK293T), 1,026,883 (HepG2) and 339,109 (T cell) sequences.
 
 ### Expected input format
 
